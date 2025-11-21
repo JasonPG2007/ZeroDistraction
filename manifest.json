@@ -1,0 +1,11 @@
+{
+  "name": "ZeroDistraction",
+  "version": "1.0.0",
+  "description": "Demo description",
+  "manifest_version": 3,
+  "author": "Quoc Bao An Nguyen",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": ""
+  }
+}
